@@ -6,7 +6,6 @@ import { motion, useReducedMotion } from "motion/react";
 import { research, experience, projects, channels, posts, formatDate, avatarPath } from "@/app/lib/data";
 import { safeHref } from "@/app/lib/safe-href";
 import { Reveal, Stagger, StaggerItem } from "@/app/lib/motion";
-import progressData from "@/app/content/progress-summary.json";
 import { SiteNav } from "@/app/components/site-nav";
 import { SocialRow } from "@/app/components/social-row";
 import { CopyEmail } from "@/app/components/copy-email";
@@ -359,7 +358,6 @@ function Writing() {
 // ── Content ─────────────────────────────────────────────────────────────────────
 function Content() {
   return (
-    <>
       <section className="max-w-3xl mx-auto px-6 py-12 border-t border-line">
         <Reveal>
           <SectionLabel index="05 / Channels">Content</SectionLabel>
@@ -385,55 +383,6 @@ function Content() {
       </div>
       </section>
 
-      <section className="max-w-3xl mx-auto px-6 py-12 border-t border-line">
-        <Reveal>
-          <SectionLabel index="06 / Prep">Exam Prep</SectionLabel>
-        </Reveal>
-        <Reveal delay={0.06}>
-          <Link
-            href="/progress"
-            className="group block rounded-[var(--radius-panel)] border border-line bg-surface/60 backdrop-blur-sm p-5 h-full
-                       hover:-translate-y-0.5 hover:border-line-strong
-                       transition-[transform,border-color] duration-200
-                       focus-visible:outline-none"
-          >
-            <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <p className="font-heading font-bold uppercase tracking-wide text-ink group-hover:text-accent transition-colors">
-                Kyudai Special Exam &middot; Progress
-              </p>
-              <p className="font-mono text-[11px] text-accent tabular-nums">
-                {progressData.daysRemaining} days
-              </p>
-            </div>
-            <p className="mt-2 text-sm text-muted leading-relaxed">
-              Mathematics &amp; Geomechanics &mdash; every topic learned, every drill item closed,
-              and what remains. One target: {progressData.examDate}.
-            </p>
-            <div className="mt-4 flex items-center gap-3">
-              <div className="h-1.5 flex-1 rounded-full bg-line overflow-hidden">
-                <div
-                  className="h-full bg-accent"
-                  style={{
-                    width: `${Math.round(
-                      (progressData.itemsDone / progressData.itemsTotal) * 100
-                      )}%`,
-                      }}
-                      />
-                      </div>
-                      <span className="font-mono text-[11px] text-muted tabular-nums shrink-0">
-                      {progressData.itemsDone}/{progressData.itemsTotal}
-                      </span>
-              <span
-                aria-hidden
-                className="text-accent text-sm transition-transform duration-200 group-hover:translate-x-0.5"
-              >
-                &rarr;
-              </span>
-            </div>
-          </Link>
-        </Reveal>
-      </section>
-    </>
   );
 }
 
