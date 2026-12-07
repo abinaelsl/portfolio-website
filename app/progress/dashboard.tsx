@@ -24,7 +24,6 @@ type Week = {
 type Progress = {
   generated: string;
   examDate: string;
-  daysRemaining: number;
   totals: {
     weeks: number;
     weeksStarted: number;
@@ -197,6 +196,15 @@ export function Dashboard() {
   const itemPct = pct(t.itemsDone, t.itemsTotal);
   const nextUp = data.weeks.find((w) => w.done < w.total);
 
+  // Countdown is computed at render time (the page is force-dynamic), not baked
+  // into the JSON — otherwise the data file would change every single day.
+  const daysLeft = Math.max(
+    0,
+    Math.ceil(
+      (new Date(`${data.examDate}T09:00:00+09:00`).getTime() - Date.now()) / 86_400_000,
+    ),
+  );
+
   const learned: string[] = [];
   const remaining: string[] = [];
   for (const w of data.weeks) {
@@ -233,13 +241,13 @@ export function Dashboard() {
           {/* headline stats */}
           <Reveal delay={0.1}>
             <div className="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-3">
-              <Stat value={String(data.daysRemaining)} label="days to exam" />
+              <Stat value={String(daysLeft)} label="days to exam" />
               <Stat value={`${itemPct}%`} label="items closed" />
               <Stat value={`${t.itemsDone}/${t.itemsTotal}`} label="items" />
               <Stat value={`${t.hoursActual}/${t.hoursPlanned}`} label="hours" />
             </div>
             <p className="mt-3 font-mono text-[11px] text-faint">
-              exam {data.examDate} · generated {data.generated}
+              exam {data.examDate} · reviewed {data.generated}
             </p>
           </Reveal>
 
