@@ -6,7 +6,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { research, experience, projects, channels, posts, formatDate, avatarPath } from "@/app/lib/data";
 import { safeHref } from "@/app/lib/safe-href";
 import { Reveal, Stagger, StaggerItem } from "@/app/lib/motion";
-import progressData from "@/app/content/progress.json";
+import progressData from "@/app/content/progress-summary.json";
 import { SiteNav } from "@/app/components/site-nav";
 import { SocialRow } from "@/app/components/social-row";
 import { CopyEmail } from "@/app/components/copy-email";
@@ -415,14 +415,14 @@ function Content() {
                   className="h-full bg-accent"
                   style={{
                     width: `${Math.round(
-                      (progressData.totals.itemsDone / progressData.totals.itemsTotal) * 100
-                    )}%`,
-                  }}
-                />
-              </div>
-              <span className="font-mono text-[11px] text-muted tabular-nums shrink-0">
-                {progressData.totals.itemsDone}/{progressData.totals.itemsTotal}
-              </span>
+                      (progressData.itemsDone / progressData.itemsTotal) * 100
+                      )}%`,
+                      }}
+                      />
+                      </div>
+                      <span className="font-mono text-[11px] text-muted tabular-nums shrink-0">
+                      {progressData.itemsDone}/{progressData.itemsTotal}
+                      </span>
               <span
                 aria-hidden
                 className="text-accent text-sm transition-transform duration-200 group-hover:translate-x-0.5"
