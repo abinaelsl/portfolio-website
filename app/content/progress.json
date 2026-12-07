@@ -1,0 +1,1837 @@
+{
+  "generated": "2026-12-07",
+  "examDate": "2027-06-01",
+  "daysRemaining": 176,
+  "totals": {
+    "weeks": 26,
+    "weeksStarted": 1,
+    "itemsDone": 11,
+    "itemsTotal": 221,
+    "hoursPlanned": 248,
+    "hoursActual": 8.0
+  },
+  "subjects": [
+    {
+      "key": "maths",
+      "label": "Mathematics",
+      "done": 5,
+      "total": 81
+    },
+    {
+      "key": "geo",
+      "label": "Geomechanics",
+      "done": 4,
+      "total": 119
+    }
+  ],
+  "blocks": [
+    {
+      "label": "Maths",
+      "topics": [
+        "Differentiation",
+        "Integration technique",
+        "Probability",
+        "1st-order ODEs",
+        "Recall week (New Year)",
+        "2nd-order constant-coefficient ODEs",
+        "Matrices",
+        "Eigenvalues & eigenvectors",
+        "Diagonalisation, Aⁿ, Cayley–Hamilton",
+        "Quadratic forms → conics; vectors",
+        "Multiple integrals",
+        "Statistics",
+        "ODE substitutions & systems",
+        "Partial derivatives, extrema, Maclaurin",
+        "Parametric curves & applications",
+        "Error-log redrill + exact ODEs",
+        "R6 Maths second look",
+        "R7 Maths review",
+        "Two weakest maths topics",
+        "Second pass: R5 Maths",
+        "Second pass: R6 Maths",
+        "Second pass: R7 Maths",
+        "Second pass: R8 Maths",
+        "Second pass: Error log decides",
+        "Taper"
+      ],
+      "done": 1,
+      "total": 25
+    },
+    {
+      "label": "Geomechanics",
+      "topics": [
+        "Phase relations (numeric)",
+        "Compaction",
+        "Permeability",
+        "Heads, seepage, quick condition",
+        "Recall week (New Year)",
+        "Effective stress profiles",
+        "Consolidation settlement",
+        "Consolidation rate",
+        "Stress & Mohr circle",
+        "Shear strength & triaxial",
+        "Rankine I",
+        "Rankine II",
+        "Slope stability",
+        "Bearing capacity & flow nets (recognition)",
+        "Error-log redrill",
+        "R5 review",
+        "R6 review",
+        "R7 review",
+        "Two weakest soil topics",
+        "Second pass: R5 P5/P6",
+        "Second pass: R6 P5/P6",
+        "Second pass: R7 P5/P6",
+        "Second pass: intl Soil + R4 P6(3)",
+        "Second pass: Error log decides",
+        "Taper"
+      ],
+      "done": 1,
+      "total": 25
+    }
+  ],
+  "weeks": [
+    {
+      "n": 1,
+      "dates": "Nov 30 – Dec 6",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "hoursPlanned": 6,
+      "hoursActual": 8.0,
+      "status": "on track",
+      "reviewed": "2026-12-07",
+      "mathsTopic": "Differentiation",
+      "geoTopic": "Phase relations (numeric)",
+      "items": [
+        {
+          "id": "W01-ML",
+          "label": "Learn: product/chain, log differentiation (x^f(x)), inverse trig & hyperbolic, curve sketching — Paul's Calc I",
+          "done": true,
+          "subject": "maths"
+        },
+        {
+          "id": "W01-MD1",
+          "label": "Drill: intl M1",
+          "done": true,
+          "subject": "maths"
+        },
+        {
+          "id": "W01-MD2",
+          "label": "Drill: R4 M1",
+          "done": true,
+          "subject": "maths"
+        },
+        {
+          "id": "W01-MD3",
+          "label": "Drill: R5 M1(1)",
+          "done": true,
+          "subject": "maths"
+        },
+        {
+          "id": "W01-MD4",
+          "label": "Drill: R8 M1",
+          "done": true,
+          "subject": "maths"
+        },
+        {
+          "id": "W01-SL",
+          "label": "Learn: γt, γd, γsat, γ′ from Gs, e, Sr, w; back-calculate w, e, Sr — H&I 2.4, HO Soil I 1 & 2-1",
+          "done": true,
+          "subject": "geo"
+        },
+        {
+          "id": "W01-SD1",
+          "label": "Drill: intl Q1(1)(a)(b)",
+          "done": true,
+          "subject": "geo"
+        },
+        {
+          "id": "W01-SD2",
+          "label": "Drill: R7 P5(1)(a)–(c)",
+          "done": true,
+          "subject": "geo"
+        },
+        {
+          "id": "W01-SD3",
+          "label": "Drill: R4 P5(1)(a)",
+          "done": true,
+          "subject": "geo"
+        },
+        {
+          "id": "W01-R",
+          "label": "Recall: build/extend the one-page formula sheet, then rewrite it from memory",
+          "done": true,
+          "subject": "weekly"
+        },
+        {
+          "id": "W01-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": true,
+          "subject": "weekly"
+        }
+      ],
+      "done": 11,
+      "total": 11
+    },
+    {
+      "n": 2,
+      "dates": "Dec 7 – Dec 13",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "hoursPlanned": 8,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Integration technique",
+      "geoTopic": "Compaction",
+      "items": [
+        {
+          "id": "W02-ML",
+          "label": "Learn: substitution, by parts, trig identities, t = tan(x/2), reduction formulas — Paul's Calc II",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W02-MD1",
+          "label": "Drill: intl M2(1)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W02-MD2",
+          "label": "Drill: R5 M1(2)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W02-MD3",
+          "label": "Drill: R8 M2(1)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W02-SL",
+          "label": "Learn: Proctor curve, optimum water content, zero-air-voids curve, compaction energy — H&I 5.1–5.3",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W02-SD1",
+          "label": "Drill: R4 P5(1)(b)–(d)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W02-SD2",
+          "label": "Drill: R7 P5(1)(d)(e)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W02-SD3",
+          "label": "Drill: R5 P5 1)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W02-R",
+          "label": "Recall: build/extend the one-page formula sheet, then rewrite it from memory",
+          "done": false,
+          "subject": "weekly"
+        },
+        {
+          "id": "W02-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "weekly"
+        }
+      ],
+      "done": 0,
+      "total": 10
+    },
+    {
+      "n": 3,
+      "dates": "Dec 14 – Dec 20",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "hoursPlanned": 8,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Probability",
+      "geoTopic": "Permeability",
+      "items": [
+        {
+          "id": "W03-ML",
+          "label": "Learn: normalise a pdf, E[X], Var[X], P(a ≤ X ≤ b), change of variable y = ax + b — K 24.5–24.6",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W03-MD1",
+          "label": "Drill: intl M6",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W03-MD2",
+          "label": "Drill: R4 M5",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W03-MD3",
+          "label": "Drill: R5 M6",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W03-MD4",
+          "label": "Drill: R8 M6",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W03-SL",
+          "label": "Learn: Darcy, constant-head test, derive the falling-head formula — H&I 6.1–6.6",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W03-SD1",
+          "label": "Drill: R4 P5(2)(e)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W03-SD2",
+          "label": "Drill: R5 P5 2) (full falling-head derivation)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W03-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "weekly"
+        },
+        {
+          "id": "W03-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "weekly"
+        }
+      ],
+      "done": 0,
+      "total": 10
+    },
+    {
+      "n": 4,
+      "dates": "Dec 21 – Dec 27",
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "hoursPlanned": 6,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "1st-order ODEs",
+      "geoTopic": "Heads, seepage, quick condition",
+      "items": [
+        {
+          "id": "W04-ML",
+          "label": "Learn: separable, linear with integrating factor, exact — K 1.3–1.5",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W04-MD1",
+          "label": "Drill: intl M3(1)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W04-MD2",
+          "label": "Drill: R4 M3(1)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W04-MD3",
+          "label": "Drill: R5 M3",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W04-SL",
+          "label": "Learn: total/pressure/elevation head with flow, upward flow, ic = (Gs−1)/(1+e) — H&I 6.7–6.8, 7.6–7.8",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W04-SD1",
+          "label": "Drill: R4 P5(2)(f)(g)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W04-SD2",
+          "label": "Drill: R6 P5 1)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W04-SD3",
+          "label": "Drill: R7 P5(2)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W04-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "weekly"
+        },
+        {
+          "id": "W04-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "weekly"
+        }
+      ],
+      "done": 0,
+      "total": 10
+    },
+    {
+      "n": 5,
+      "dates": "Dec 28 – Jan 3",
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "hoursPlanned": 4,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Recall week (New Year)",
+      "geoTopic": "Recall week (New Year)",
+      "items": [
+        {
+          "id": "W05-R1",
+          "label": "Formula sheet from memory, checked",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W05-MD1",
+          "label": "Cold redo: intl M1",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W05-MD2",
+          "label": "Cold redo: intl M3(1)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W05-MD3",
+          "label": "Cold redo: intl M6",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W05-SD1",
+          "label": "Cold redo: intl Q1(1)(a)(b)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W05-SD2",
+          "label": "Cold redo: R7 P5(1)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W05-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "weekly"
+        }
+      ],
+      "done": 0,
+      "total": 7
+    },
+    {
+      "n": 6,
+      "dates": "Jan 4 – Jan 10",
+      "start": "2026-01-04",
+      "end": "2026-01-10",
+      "hoursPlanned": 8,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "2nd-order constant-coefficient ODEs",
+      "geoTopic": "Effective stress profiles",
+      "items": [
+        {
+          "id": "W06-ML",
+          "label": "Learn: characteristic roots (real, repeated, complex), undetermined coefficients, initial conditions, damped sketch — K 2.1–2.2, 2.7",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W06-MD1",
+          "label": "Drill: intl M3(2)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W06-MD2",
+          "label": "Drill: R5 M4",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W06-MD3",
+          "label": "Drill: R7 M4",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W06-SL",
+          "label": "Learn: σ, u, σ′ with depth; water-table lowering; capillarity; surcharge — H&I 7.1–7.5",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W06-SD1",
+          "label": "Drill: intl Q1(1)(c)(d)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W06-SD2",
+          "label": "Drill: R5 P5 3)A–B",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W06-SD3",
+          "label": "Drill: R6 P5 2)(a)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W06-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "weekly"
+        },
+        {
+          "id": "W06-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "weekly"
+        }
+      ],
+      "done": 0,
+      "total": 10
+    },
+    {
+      "n": 7,
+      "dates": "Jan 11 – Jan 17",
+      "start": "2026-01-11",
+      "end": "2026-01-17",
+      "hoursPlanned": 8,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Matrices",
+      "geoTopic": "Consolidation settlement",
+      "items": [
+        {
+          "id": "W07-ML",
+          "label": "Learn: determinants, inverse (incl. 4×4 by cofactors / row reduction), rank — K 7.1–7.2, 7.7–7.8",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W07-MD1",
+          "label": "Drill: R8 M3(1)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W07-MD2",
+          "label": "Drill: R7 M3(1-1)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W07-SL",
+          "label": "Learn: e–log σ′, Cc, mv, NC vs OC, OCR, final settlement — H&I 9.3–9.4, 9.8–9.12",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W07-SD1",
+          "label": "Drill: R7 P5(3)(h)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W07-SD2",
+          "label": "Drill: R6 P5 2)(c)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W07-SD3",
+          "label": "Drill: R5 P5 4)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W07-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "weekly"
+        },
+        {
+          "id": "W07-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "weekly"
+        }
+      ],
+      "done": 0,
+      "total": 9
+    },
+    {
+      "n": 8,
+      "dates": "Jan 18 – Jan 24",
+      "start": "2026-01-18",
+      "end": "2026-01-24",
+      "hoursPlanned": 8,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Eigenvalues & eigenvectors",
+      "geoTopic": "Consolidation rate",
+      "items": [
+        {
+          "id": "W08-ML",
+          "label": "Learn: eigenvalues/eigenvectors 2×2 and 3×3, unit eigenvectors — 3Blue1Brown ep. 14, then K 8.1",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W08-MD1",
+          "label": "Drill: intl M5(1)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W08-MD2",
+          "label": "Drill: R8 M3(2)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W08-MD3",
+          "label": "Drill: R5 M5(1)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W08-SL",
+          "label": "Learn: Terzaghi, Tv = cv·t/Hdr², U–Tv, cv from data, k = cv·mv·γw, sand drains — H&I 9.5–9.7, 9.15",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W08-SD1",
+          "label": "Drill: R4 P5(3)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W08-SD2",
+          "label": "Drill: R7 P5(3)(i)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W08-SD3",
+          "label": "Drill: R6 P5 2)(b)(d)(e)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W08-SD4",
+          "label": "Drill: R5 P5 3)C and 5)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W08-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "weekly"
+        },
+        {
+          "id": "W08-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "weekly"
+        }
+      ],
+      "done": 0,
+      "total": 11
+    },
+    {
+      "n": 9,
+      "dates": "Jan 25 – Jan 31",
+      "start": "2026-01-25",
+      "end": "2026-01-31",
+      "hoursPlanned": 8,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Diagonalisation, Aⁿ, Cayley–Hamilton",
+      "geoTopic": "Stress & Mohr circle",
+      "items": [
+        {
+          "id": "W09-ML",
+          "label": "Learn: diagonalisation and Aⁿ; Cayley–Hamilton; Jordan/nilpotent powers — K 8.3–8.4",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W09-MD1",
+          "label": "Drill: intl M5(2)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W09-MD2",
+          "label": "Drill: R4 M4",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W09-MD3",
+          "label": "Drill: R5 M5(2)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W09-MD4",
+          "label": "Drill: R7 M3",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W09-SL",
+          "label": "Learn: principal stresses from a 2D state, pole method, plane angles — H&I ch. 10 (10.6), Solid Mech lecture 10",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W09-SD1",
+          "label": "Drill: R7 P6(1)(d)(e) — done both ways (Mohr circle AND eigenvalues of the stress matrix)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W09-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "weekly"
+        },
+        {
+          "id": "W09-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "weekly"
+        }
+      ],
+      "done": 0,
+      "total": 9
+    },
+    {
+      "n": 10,
+      "dates": "Feb 1 – Feb 7",
+      "start": "2026-02-01",
+      "end": "2026-02-07",
+      "hoursPlanned": 8,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Quadratic forms → conics; vectors",
+      "geoTopic": "Shear strength & triaxial",
+      "items": [
+        {
+          "id": "W10-ML",
+          "label": "Learn: rotate a quadratic form with eigenvectors, translate, sketch; cross & triple product — K 8.4, 9.1–9.3",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W10-MD1",
+          "label": "Drill: R6 M3",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W10-MD2",
+          "label": "Drill: intl M4",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W10-SL",
+          "label": "Learn: Mohr–Coulomb, effective vs total, CD/CU/UU, failure plane 45° + φ/2, OC vs NC — H&I ch. 11, HO Soil II 3–4",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W10-SD1",
+          "label": "Drill: R4 P6(1)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W10-SD2",
+          "label": "Drill: R4 P6(2)(a)–(f)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W10-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "weekly"
+        },
+        {
+          "id": "W10-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "weekly"
+        }
+      ],
+      "done": 0,
+      "total": 8
+    },
+    {
+      "n": 11,
+      "dates": "Feb 8 – Feb 14",
+      "start": "2026-02-08",
+      "end": "2026-02-14",
+      "hoursPlanned": 8,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Multiple integrals",
+      "geoTopic": "Rankine I",
+      "items": [
+        {
+          "id": "W11-ML",
+          "label": "Learn: polar, spherical, Jacobians, surface area, volume of a region — K 10.3, 10.6–10.7",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W11-MD1",
+          "label": "Drill: intl M2(2)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W11-MD2",
+          "label": "Drill: R8 M2(2)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W11-MD3",
+          "label": "Drill: R4 M2",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W11-MD4",
+          "label": "Drill: R6 M2",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W11-SL",
+          "label": "Learn: K₀, active/passive from the Mohr–Coulomb circle, slip planes 45° ± φ/2, Ka/Kp in terms of K₀ — H&I 12.2–12.4, HO Soil II 5",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W11-SD1",
+          "label": "Drill: R5 P6(1)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W11-SD2",
+          "label": "Drill: R5 P6(2)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W11-SD3",
+          "label": "Drill: R6 P6(1)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W11-SD4",
+          "label": "Drill: R7 P6(2)(3)(a)(b)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W11-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "weekly"
+        },
+        {
+          "id": "W11-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "weekly"
+        }
+      ],
+      "done": 0,
+      "total": 12
+    },
+    {
+      "n": 12,
+      "dates": "Feb 15 – Feb 21",
+      "start": "2026-02-15",
+      "end": "2026-02-21",
+      "hoursPlanned": 8,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Statistics",
+      "geoTopic": "Rankine II",
+      "items": [
+        {
+          "id": "W12-ML",
+          "label": "Learn: CI (known σ), sample size for a proportion, one- and two-sided z-tests — K 25.2–25.4",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W12-MD1",
+          "label": "Drill: R4 M6",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W12-MD2",
+          "label": "Drill: R7 M5",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W12-MD3",
+          "label": "Drill: R5 M7",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W12-MD4",
+          "label": "Drill: R6 M5",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W12-MD5",
+          "label": "Drill: R8 M7",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W12-SL",
+          "label": "Learn: c′ and tension crack z₀, water table (γ′ + separate water thrust), passive side, resultant & point of action — H&I 12.4–12.6, AGE 03",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W12-SD1",
+          "label": "Drill: intl Q1(2)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W12-SD2",
+          "label": "Drill: R4 P6(3)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W12-SD3",
+          "label": "Drill: R6 P6(2)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W12-SD4",
+          "label": "Drill: R7 P6(3)(c)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W12-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W12-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "geo"
+        }
+      ],
+      "done": 0,
+      "total": 13
+    },
+    {
+      "n": 13,
+      "dates": "Feb 22 – Feb 28",
+      "start": "2026-02-22",
+      "end": "2026-02-28",
+      "hoursPlanned": 10,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "ODE substitutions & systems",
+      "geoTopic": "Slope stability",
+      "items": [
+        {
+          "id": "W13-ML",
+          "label": "Learn: Bernoulli/homogeneous, y·y″+(y′)² = (y·y′)′, u = x·y, simultaneous linear ODEs — Paul's DE",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W13-MD1",
+          "label": "Drill: R6 M4",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W13-MD2",
+          "label": "Drill: R8 M4",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W13-MD3",
+          "label": "Drill: R8 M5",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W13-SL",
+          "label": "Learn: infinite slope (dry, submerged, seepage-parallel), Fs = tanφ/tanα; slices at recognition level — AGE 02 + exercise sheet",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W13-SD1",
+          "label": "Drill: R7 P6(1)(a)–(g)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W13-T",
+          "label": "Timed: R4 Maths, 90 min → score: __ /100",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W13-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W13-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "geo"
+        }
+      ],
+      "done": 0,
+      "total": 9
+    },
+    {
+      "n": 14,
+      "dates": "Mar 1 – Mar 7",
+      "start": "2026-03-01",
+      "end": "2026-03-07",
+      "hoursPlanned": 10,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Partial derivatives, extrema, Maclaurin",
+      "geoTopic": "Bearing capacity & flow nets (recognition)",
+      "items": [
+        {
+          "id": "W14-ML",
+          "label": "Learn: partial derivatives, 2-variable extrema (Hessian), Maclaurin series — Paul's Calc III + Calc II series",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W14-MD1",
+          "label": "Drill: R6 M1",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W14-MD2",
+          "label": "Drill: R7 M1",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W14-SL",
+          "label": "Learn: bearing capacity (AGE 05), flow nets (H&I 6.7), then earth-pressure / triaxial fill-in vocabulary",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W14-SD1",
+          "label": "Drill: fill-in vocabulary from R4 P6(1), R5 P6(1), R6 P6(1), R7 P6(2) — all cold",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W14-T",
+          "label": "Timed: R4 P5 + P6, 90 min → score: __ /100",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W14-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W14-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "geo"
+        }
+      ],
+      "done": 0,
+      "total": 8
+    },
+    {
+      "n": 15,
+      "dates": "Mar 8 – Mar 14",
+      "start": "2026-03-08",
+      "end": "2026-03-14",
+      "hoursPlanned": 10,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Parametric curves & applications",
+      "geoTopic": "Error-log redrill",
+      "items": [
+        {
+          "id": "W15-ML",
+          "label": "Learn: cycloid area, arc length, volume of revolution, related rates, Torricelli draining — Paul's Calc II",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W15-MD1",
+          "label": "Drill: R7 M2",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W15-MD2",
+          "label": "Drill: R5 M2",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W15-SL",
+          "label": "Redrill: two weakest soil topics so far (from the topic tracker) back to H&I → topics: ______",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W15-SD1",
+          "label": "Two fresh sub-parts on weak topic 1",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W15-SD2",
+          "label": "Two fresh sub-parts on weak topic 2",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W15-T",
+          "label": "Timed: R5 Maths, 90 min → score: __ /100",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W15-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W15-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "geo"
+        }
+      ],
+      "done": 0,
+      "total": 9
+    },
+    {
+      "n": 16,
+      "dates": "Mar 15 – Mar 21",
+      "start": "2026-03-15",
+      "end": "2026-03-21",
+      "hoursPlanned": 10,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Error-log redrill + exact ODEs",
+      "geoTopic": "R5 review",
+      "items": [
+        {
+          "id": "W16-ML",
+          "label": "Redrill: weakest maths topics from the error log → topics: ______",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W16-MD1",
+          "label": "Drill: R4 M3(2)(3)",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W16-SL",
+          "label": "Review: any R5 P5/P6 part still missed, untimed",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W16-T",
+          "label": "Timed: R5 P5 + P6, 90 min → score: __ /100",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W16-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W16-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "geo"
+        }
+      ],
+      "done": 0,
+      "total": 6
+    },
+    {
+      "n": 17,
+      "dates": "Mar 22 – Mar 28",
+      "start": "2026-03-22",
+      "end": "2026-03-28",
+      "hoursPlanned": 12,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "R6 Maths second look",
+      "geoTopic": "R6 review",
+      "items": [
+        {
+          "id": "W17-ML",
+          "label": "Review: every R6 Maths part dropped in the timed set",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W17-SL",
+          "label": "Review: R6 P5 + P6",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W17-T1",
+          "label": "Timed: R6 Maths, 90 min → score: __ /100",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W17-T2",
+          "label": "Timed: R6 P5 + P6, 90 min → score: __ /100",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W17-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W17-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "geo"
+        }
+      ],
+      "done": 0,
+      "total": 6
+    },
+    {
+      "n": 18,
+      "dates": "Mar 29 – Apr 4",
+      "start": "2026-03-29",
+      "end": "2026-04-04",
+      "hoursPlanned": 12,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "R7 Maths review",
+      "geoTopic": "R7 review",
+      "items": [
+        {
+          "id": "W18-ML",
+          "label": "Review: R7 Maths",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W18-SL",
+          "label": "Review: R7 P5 + P6",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W18-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W18-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "geo"
+        }
+      ],
+      "done": 0,
+      "total": 4
+    },
+    {
+      "n": 19,
+      "dates": "Apr 5 – Apr 11",
+      "start": "2026-04-05",
+      "end": "2026-04-11",
+      "hoursPlanned": 12,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Two weakest maths topics",
+      "geoTopic": "Two weakest soil topics",
+      "items": [
+        {
+          "id": "W19-ML",
+          "label": "Back to the book: weakest maths topics from the Checkpoint 2 mock → topics: ______",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W19-MD1",
+          "label": "Two fresh questions on each",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W19-SL",
+          "label": "Back to the book: weakest soil topics from the mock → topics: ______",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W19-SD1",
+          "label": "Two fresh questions on each",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W19-T1",
+          "label": "Timed: R7 Maths, 90 min → score: __ /100",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W19-T2",
+          "label": "Timed: R8 Maths, 90 min → score: __ /100",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W19-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W19-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "geo"
+        }
+      ],
+      "done": 0,
+      "total": 8
+    },
+    {
+      "n": 20,
+      "dates": "Apr 12 – Apr 18",
+      "start": "2026-04-12",
+      "end": "2026-04-18",
+      "hoursPlanned": 12,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Second pass R4 Maths",
+      "geoTopic": "Second pass R4 P5 + P6",
+      "items": [
+        {
+          "id": "W20-MD1",
+          "label": "Second pass: R4 Maths, timed per question",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W20-SD1",
+          "label": "Second pass: R4 P5 + P6, timed per question",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W20-T",
+          "label": "Timed pair: intl Maths + intl Soil → scores: __ /100, __ /50",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W20-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W20-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "geo"
+        }
+      ],
+      "done": 0,
+      "total": 5
+    },
+    {
+      "n": 21,
+      "dates": "Apr 19 – Apr 25",
+      "start": "2026-04-19",
+      "end": "2026-04-25",
+      "hoursPlanned": 12,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Second pass: R5 Maths",
+      "geoTopic": "Second pass: R5 P5/P6",
+      "items": [
+        {
+          "id": "W21-ML",
+          "label": "Weakest maths topic(s) from this week's mock: back to the book + fresh questions",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W21-MD1",
+          "label": "Second pass: R5 Maths, timed per question",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W21-SL",
+          "label": "Weakest soil topic(s) from this week's mock: back to the book + fresh questions",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W21-SD1",
+          "label": "Second pass: R5 P5/P6, timed per question",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W21-T",
+          "label": "Full mock (pattern.md): Maths 90 min + Geomechanics 90 min → scores: __ /100, __ /100",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W21-E",
+          "label": "Mock review: every lost mark rewritten as a clean solution and logged",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W21-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W21-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "geo"
+        }
+      ],
+      "done": 0,
+      "total": 8
+    },
+    {
+      "n": 22,
+      "dates": "Apr 26 – May 2",
+      "start": "2026-04-26",
+      "end": "2026-05-02",
+      "hoursPlanned": 14,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Second pass: R6 Maths",
+      "geoTopic": "Second pass: R6 P5/P6",
+      "items": [
+        {
+          "id": "W22-ML",
+          "label": "Weakest maths topic(s) from this week's mock: back to the book + fresh questions",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W22-MD1",
+          "label": "Second pass: R6 Maths, timed per question",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W22-SL",
+          "label": "Weakest soil topic(s) from this week's mock: back to the book + fresh questions",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W22-SD1",
+          "label": "Second pass: R6 P5/P6, timed per question",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W22-T",
+          "label": "Full mock (pattern.md) — CHECKPOINT 3 mock 1 of 3: Maths __ /100, Geomechanics __ /100 (targets ≥ 70 each)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W22-E",
+          "label": "Mock review: every lost mark rewritten as a clean solution and logged",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W22-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W22-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "geo"
+        }
+      ],
+      "done": 0,
+      "total": 8
+    },
+    {
+      "n": 23,
+      "dates": "May 3 – May 9",
+      "start": "2026-05-03",
+      "end": "2026-05-09",
+      "hoursPlanned": 14,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Second pass: R7 Maths",
+      "geoTopic": "Second pass: R7 P5/P6",
+      "items": [
+        {
+          "id": "W23-ML",
+          "label": "Weakest maths topic(s) from this week's mock: back to the book + fresh questions",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W23-MD1",
+          "label": "Second pass: R7 Maths, timed per question",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W23-SL",
+          "label": "Weakest soil topic(s) from this week's mock: back to the book + fresh questions",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W23-SD1",
+          "label": "Second pass: R7 P5/P6, timed per question",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W23-T",
+          "label": "Full mock (pattern.md) — CHECKPOINT 3 mock 2 of 3: Maths __ /100, Geomechanics __ /100 (targets ≥ 70 each)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W23-E",
+          "label": "Mock review: every lost mark rewritten as a clean solution and logged",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W23-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W23-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "geo"
+        }
+      ],
+      "done": 0,
+      "total": 8
+    },
+    {
+      "n": 24,
+      "dates": "May 10 – May 16",
+      "start": "2026-05-10",
+      "end": "2026-05-16",
+      "hoursPlanned": 14,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Second pass: R8 Maths",
+      "geoTopic": "Second pass: intl Soil + R4 P6(3)",
+      "items": [
+        {
+          "id": "W24-ML",
+          "label": "Weakest maths topic(s) from this week's mock: back to the book + fresh questions",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W24-MD1",
+          "label": "Second pass: R8 Maths, timed per question",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W24-SL",
+          "label": "Weakest soil topic(s) from this week's mock: back to the book + fresh questions",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W24-SD1",
+          "label": "Second pass: intl Soil + R4 P6(3), timed per question",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W24-T",
+          "label": "Full mock (pattern.md) — CHECKPOINT 3 mock 3 of 3: Maths __ /100, Geomechanics __ /100 (targets ≥ 70 each)",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W24-E",
+          "label": "Mock review: every lost mark rewritten as a clean solution and logged",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W24-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W24-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "geo"
+        }
+      ],
+      "done": 0,
+      "total": 8
+    },
+    {
+      "n": 25,
+      "dates": "May 17 – May 23",
+      "start": "2026-05-17",
+      "end": "2026-05-23",
+      "hoursPlanned": 12,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Second pass: Error log decides",
+      "geoTopic": "Second pass: Error log decides",
+      "items": [
+        {
+          "id": "W25-ML",
+          "label": "Weakest maths topic(s) from this week's mock: back to the book + fresh questions",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W25-MD1",
+          "label": "Second pass: Error log decides, timed per question",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W25-SL",
+          "label": "Weakest soil topic(s) from this week's mock: back to the book + fresh questions",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W25-SD1",
+          "label": "Second pass: Error log decides, timed per question",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W25-T",
+          "label": "Full mock (pattern.md): Maths 90 min + Geomechanics 90 min → scores: __ /100, __ /100",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W25-E",
+          "label": "Mock review: every lost mark rewritten as a clean solution and logged",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W25-R",
+          "label": "Recall: formula sheet from memory + one question from 2+ weeks ago",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W25-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "geo"
+        }
+      ],
+      "done": 0,
+      "total": 8
+    },
+    {
+      "n": 26,
+      "dates": "May 24 – exam",
+      "start": "2026-05-24",
+      "end": "2027-06-01",
+      "hoursPlanned": 6,
+      "hoursActual": 0.0,
+      "status": "not started",
+      "reviewed": "—",
+      "mathsTopic": "Taper",
+      "geoTopic": "Taper",
+      "items": [
+        {
+          "id": "W26-R1",
+          "label": "Formula sheet from memory, twice this week",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W26-R2",
+          "label": "Derivation recall: falling head, Ka/Kp from the Mohr circle, consolidation, ODE recipes",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W26-R3",
+          "label": "Read through the whole error log once",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W26-T",
+          "label": "One light mock 7–10 days before the exam",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W26-REST",
+          "label": "Rest day before the exam — no study",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W26-E",
+          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "done": false,
+          "subject": "geo"
+        }
+      ],
+      "done": 0,
+      "total": 6
+    }
+  ]
+}
