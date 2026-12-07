@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "examDate": "2027-06-01",
   "daysRemaining": 176,
   "totals": {
     "weeks": 26,
     "weeksStarted": 1,
-    "itemsDone": 0,
+    "itemsDone": 11,
     "itemsTotal": 221,
     "hoursPlanned": 248,
     "hoursActual": 8.0
@@ -106,71 +106,71 @@
         {
           "id": "W01-ML",
           "label": "Learn: product/chain, log differentiation (x^f(x)), inverse trig & hyperbolic, curve sketching — Paul's Calc I",
-          "done": false,
+          "done": true,
           "subject": "maths"
         },
         {
           "id": "W01-MD1",
           "label": "Drill: intl M1",
-          "done": false,
+          "done": true,
           "subject": "maths"
         },
         {
           "id": "W01-MD2",
           "label": "Drill: R4 M1",
-          "done": false,
+          "done": true,
           "subject": "maths"
         },
         {
           "id": "W01-MD3",
           "label": "Drill: R5 M1(1)",
-          "done": false,
+          "done": true,
           "subject": "maths"
         },
         {
           "id": "W01-MD4",
           "label": "Drill: R8 M1",
-          "done": false,
+          "done": true,
           "subject": "maths"
         },
         {
           "id": "W01-SL",
           "label": "Learn: γt, γd, γsat, γ′ from Gs, e, Sr, w; back-calculate w, e, Sr — H&I 2.4, HO Soil I 1 & 2-1",
-          "done": false,
+          "done": true,
           "subject": "geo"
         },
         {
           "id": "W01-SD1",
           "label": "Drill: intl Q1(1)(a)(b)",
-          "done": false,
+          "done": true,
           "subject": "geo"
         },
         {
           "id": "W01-SD2",
           "label": "Drill: R7 P5(1)(a)–(c)",
-          "done": false,
+          "done": true,
           "subject": "geo"
         },
         {
           "id": "W01-SD3",
           "label": "Drill: R4 P5(1)(a)",
-          "done": false,
+          "done": true,
           "subject": "geo"
         },
         {
           "id": "W01-R",
           "label": "Recall: build/extend the one-page formula sheet, then rewrite it from memory",
-          "done": false,
+          "done": true,
           "subject": "weekly"
         },
         {
           "id": "W01-E",
           "label": "Error log updated: one line per miss this week (or \"no misses\")",
-          "done": false,
+          "done": true,
           "subject": "weekly"
         }
       ],
-      "done": 0,
+      "done": 11,
       "total": 11
     },
     {
