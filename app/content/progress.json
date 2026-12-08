@@ -104,7 +104,7 @@
       "items": [
         {
           "id": "W01-ML",
-          "label": "Learn: product/chain, log differentiation (x^f(x)), inverse trig & hyperbolic, curve sketching — Paul's Calc I",
+          "label": "Learn (core, see curriculum W1 list): Chain Rule · Inverse Trig derivatives · Hyperbolic derivatives · sinh⁻¹x as a log · Logarithmic Differentiation · Critical Points + Shape of a Graph I & II — Paul's Calc I",
           "done": true,
           "subject": "maths"
         },
@@ -186,7 +186,7 @@
       "items": [
         {
           "id": "W02-ML",
-          "label": "Learn: substitution, by parts, trig identities, t = tan(x/2), reduction formulas — Paul's Calc II",
+          "label": "Learn (core, see curriculum W2 list): Substitution Rule (indef. + def.) · Integration by Parts · Integrals Involving Trig Functions · sinⁿx reduction formula + Wallis · ∫dx/(a+b cos x) via half-angle or t = tan(x/2). Stretch: Partial Fractions — Paul's Calc I/II",
           "done": false,
           "subject": "maths"
         },
@@ -1016,7 +1016,7 @@
       "items": [
         {
           "id": "W13-ML",
-          "label": "Learn: Bernoulli/homogeneous, y·y″+(y′)² = (y·y′)′, u = x·y, simultaneous linear ODEs — Paul's DE",
+          "label": "Learn (core, see curriculum W13 list): Bernoulli · Substitutions (y/x) · spotting exact derivatives ((yy′)′, (xy)″) · simultaneous ODEs by elimination — Paul's DE ch. 2",
           "done": false,
           "subject": "maths"
         },
@@ -1086,7 +1086,7 @@
       "items": [
         {
           "id": "W14-ML",
-          "label": "Learn: partial derivatives, 2-variable extrema (Hessian), Maclaurin series — Paul's Calc III + Calc II series",
+          "label": "Learn (core, see curriculum W14 list): Partial Derivatives · Higher Order Partials · Relative Min/Max (D test, D = 0 case) · Power Series and Functions · Taylor Series — Paul's Calc III + Calc II",
           "done": false,
           "subject": "maths"
         },
@@ -1150,7 +1150,7 @@
       "items": [
         {
           "id": "W15-ML",
-          "label": "Learn: cycloid area, arc length, volume of revolution, related rates, Torricelli draining — Paul's Calc II",
+          "label": "Learn (core, see curriculum W15 list): Parametric Curves (skim) · Tangents (incl. d²y/dx²) · Area · Arc Length (parametric) · Volumes by Rings · Related Rates · K 1.3 leaking-tank (Torricelli) — Paul's Calc II/I",
           "done": false,
           "subject": "maths"
         },
