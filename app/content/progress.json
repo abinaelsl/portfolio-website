@@ -186,7 +186,7 @@
       "items": [
         {
           "id": "W02-ML",
-          "label": "Learn (core, see curriculum W2 list): Substitution Rule (indef. + def.) · Integration by Parts · Integrals Involving Trig Functions · sinⁿx reduction formula + Wallis · ∫dx/(a+b cos x) via half-angle or t = tan(x/2). Stretch: Partial Fractions — Paul's Calc I/II",
+          "label": "Learn (core sections only — curriculum W2 list): Substitution Rule (indef. + def.) · Integration by Parts · Integrals Involving Trig Functions · sinⁿx reduction formula + Wallis · ∫dx/(a+b cos x) via half-angle or t = tan(x/2) — Paul's Calc I/II. *Stretch, only with time left and not part of \"done\": Partial Fractions*",
           "done": false,
           "subject": "maths"
         },
