@@ -1,25 +1,25 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-13",
   "examDate": "2027-06-01",
   "totals": {
     "weeks": 26,
-    "weeksStarted": 1,
-    "itemsDone": 11,
+    "weeksStarted": 2,
+    "itemsDone": 13,
     "itemsTotal": 221,
     "hoursPlanned": 248,
-    "hoursActual": 8.0
+    "hoursActual": 10.0
   },
   "subjects": [
     {
       "key": "maths",
       "label": "Mathematics",
-      "done": 5,
+      "done": 6,
       "total": 81
     },
     {
       "key": "geo",
       "label": "Geomechanics",
-      "done": 4,
+      "done": 5,
       "total": 119
     }
   ],
@@ -53,7 +53,7 @@
         "Second pass: Error log decides",
         "Taper"
       ],
-      "done": 1,
+      "done": 2,
       "total": 25
     },
     {
@@ -85,7 +85,7 @@
         "Second pass: Error log decides",
         "Taper"
       ],
-      "done": 1,
+      "done": 2,
       "total": 25
     }
   ],
@@ -178,16 +178,16 @@
       "start": "2026-12-07",
       "end": "2026-12-13",
       "hoursPlanned": 8,
-      "hoursActual": 0.0,
-      "status": "not started",
-      "reviewed": "—",
+      "hoursActual": 2.0,
+      "status": "behind",
+      "reviewed": "2026-12-13",
       "mathsTopic": "Integration technique",
       "geoTopic": "Compaction",
       "items": [
         {
           "id": "W02-ML",
           "label": "Learn (core sections only — curriculum W2 list): Substitution Rule (indef. + def.) · Integration by Parts · Integrals Involving Trig Functions · sinⁿx reduction formula + Wallis · ∫dx/(a+b cos x) via half-angle or t = tan(x/2) — Paul's Calc I/II. *Stretch, only with time left and not part of \"done\": Partial Fractions*",
-          "done": false,
+          "done": true,
           "subject": "maths"
         },
         {
@@ -211,7 +211,7 @@
         {
           "id": "W02-SL",
           "label": "Learn: Proctor curve, optimum water content, zero-air-voids curve, compaction energy — H&I 5.1–5.3",
-          "done": false,
+          "done": true,
           "subject": "geo"
         },
         {
@@ -245,7 +245,7 @@
           "subject": "weekly"
         }
       ],
-      "done": 0,
+      "done": 2,
       "total": 10
     },
     {
