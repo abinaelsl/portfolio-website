@@ -5,8 +5,8 @@
     "weeks": 26,
     "weeksStarted": 2,
     "itemsDone": 13,
-    "itemsTotal": 221,
-    "hoursPlanned": 248,
+    "itemsTotal": 227,
+    "hoursPlanned": 260,
     "hoursActual": 10.0
   },
   "subjects": [
@@ -14,13 +14,13 @@
       "key": "maths",
       "label": "Mathematics",
       "done": 6,
-      "total": 81
+      "total": 84
     },
     {
       "key": "geo",
       "label": "Geomechanics",
       "done": 5,
-      "total": 119
+      "total": 121
     }
   ],
   "blocks": [
@@ -31,7 +31,7 @@
         "Integration technique",
         "Probability",
         "1st-order ODEs",
-        "Recall week (New Year)",
+        "**CATCH-UP WEEK** (converted from a 4 h New Year recall week)",
         "2nd-order constant-coefficient ODEs",
         "Matrices",
         "Eigenvalues & eigenvectors",
@@ -63,7 +63,7 @@
         "Compaction",
         "Permeability",
         "Heads, seepage, quick condition",
-        "Recall week (New Year)",
+        "",
         "Effective stress profiles",
         "Consolidation settlement",
         "Consolidation rate",
@@ -405,58 +405,94 @@
       "dates": "Dec 28 – Jan 3",
       "start": "2026-12-28",
       "end": "2027-01-03",
-      "hoursPlanned": 4,
+      "hoursPlanned": 16,
       "hoursActual": 0.0,
       "status": "not started",
       "reviewed": "—",
-      "mathsTopic": "Recall week (New Year)",
-      "geoTopic": "Recall week (New Year)",
+      "mathsTopic": "**CATCH-UP WEEK** (converted from a 4 h New Year recall week)",
+      "geoTopic": "",
       "items": [
         {
           "id": "W05-R1",
-          "label": "Formula sheet from memory, checked",
+          "label": "Formula sheet: build/extend (integrals, reduction + Wallis, t=tan(x/2), 2nd-order ODE forms), then **rewrite from memory and diff** — this is the W12 checkpoint item",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W05-C1",
+          "label": "W02 carry: Drill **R5 M1(2)** — 75 min cold",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W05-C2",
+          "label": "W02 carry: Drill **R8 M2(1)** — 75 min cold",
           "done": false,
           "subject": "maths"
         },
         {
           "id": "W05-MD1",
-          "label": "Cold redo: intl M1",
+          "label": "Cold redo: intl M1 — 60 min",
           "done": false,
           "subject": "maths"
         },
         {
           "id": "W05-MD2",
-          "label": "Cold redo: intl M3(1)",
+          "label": "Cold redo: intl M3(1) — 60 min *(flex 1)*",
           "done": false,
           "subject": "maths"
         },
         {
           "id": "W05-MD3",
-          "label": "Cold redo: intl M6",
+          "label": "Cold redo: intl M6 — 60 min *(flex 2)*",
           "done": false,
           "subject": "maths"
         },
         {
+          "id": "W05-T1",
+          "label": "⏱️ **TIMED SET 1: maths, 90 min, cold, exam conditions**, scored same day + 30 min review",
+          "done": false,
+          "subject": "maths"
+        },
+        {
+          "id": "W05-C3",
+          "label": "W02 carry: Drill **R5 P5 1)** — 75 min cold",
+          "done": false,
+          "subject": "geo"
+        },
+        {
           "id": "W05-SD1",
-          "label": "Cold redo: intl Q1(1)(a)(b)",
+          "label": "Cold redo: intl Q1(1)(a)(b) — 60 min",
           "done": false,
           "subject": "geo"
         },
         {
           "id": "W05-SD2",
-          "label": "Cold redo: R7 P5(1)",
+          "label": "Cold redo: R7 P5(1) — 60 min **(also clears `W02-SD2`; same paper, do it once)**",
+          "done": false,
+          "subject": "geo"
+        },
+        {
+          "id": "W05-T2",
+          "label": "⏱️ **TIMED SET 2: soil, 45 min, cold**, then score + review",
           "done": false,
           "subject": "geo"
         },
         {
           "id": "W05-E",
-          "label": "Error log updated: one line per miss this week (or \"no misses\")",
+          "label": "Error log consolidated across W02 + W05; **weakest two maths and two soil rows ranked** — those pick the W15/W16 redrill content",
+          "done": false,
+          "subject": "weekly"
+        },
+        {
+          "id": "W05-D1",
+          "label": "Redrill the single weakest error twice, cold, before the week ends",
           "done": false,
           "subject": "weekly"
         }
       ],
       "done": 0,
-      "total": 7
+      "total": 13
     },
     {
       "n": 6,
